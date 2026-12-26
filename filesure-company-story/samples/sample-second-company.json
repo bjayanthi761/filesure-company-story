@@ -1,0 +1,6 @@
+{"note":"Made-up sample for testing uploads.","company":"Sample Foods Private Limited","filings":[
+{"id":"F1","form":"Incorporation","filed":"2019-05-02","financial_year":null,"directors":["Director A"],"capital_inr":100000},
+{"id":"F2","form":"Accounts","filed":"2022-10-20","financial_year":"2021-22","unit":"lakhs","revenue":120,"profit":8},
+{"id":"F3","form":"Accounts","filed":"20/10/2023","financial_year":"2022-23","unit":"crores","revenue":1.8,"profit":-0.1},
+{"id":"F4","form":"Accounts","filed":"2024-10-18","financial_year":"2023-24","unit":"lakhs","revenue":240}
+]}
